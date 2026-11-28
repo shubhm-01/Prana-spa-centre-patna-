@@ -179,19 +179,6 @@
           }
         );
 
-        gsap.utils.toArray(".approach-card").forEach(function (card, index) {
-          gsap.fromTo(card,
-            { y: 30, autoAlpha: 0 },
-            {
-              y: 0,
-              autoAlpha: 1,
-              duration: 0.7,
-              delay: index * 0.07,
-              ease: "power2.out",
-              scrollTrigger: { trigger: ".approach-grid", start: "top 80%", once: true }
-            }
-          );
-        });
       });
 
       motion.add("(min-width: 900px) and (prefers-reduced-motion: no-preference)", function () {
