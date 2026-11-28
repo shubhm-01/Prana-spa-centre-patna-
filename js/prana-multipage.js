@@ -1,5 +1,6 @@
 document.addEventListener("DOMContentLoaded",function(){
 const header=document.getElementById("header"),toggle=document.getElementById("nav-toggle"),nav=document.getElementById("nav"),bar=document.getElementById("scroll-bar");
+document.querySelectorAll('a[href="tel:+91918210976669"]').forEach(a=>a.setAttribute("href","tel:+918210976669"));
 const close=()=>{if(!toggle||!nav)return;toggle.setAttribute("aria-expanded","false");nav.classList.remove("open");document.body.classList.remove("menu-open")};
 if(toggle&&nav){toggle.addEventListener("click",()=>{const open=toggle.getAttribute("aria-expanded")==="true";toggle.setAttribute("aria-expanded",String(!open));nav.classList.toggle("open",!open);document.body.classList.toggle("menu-open",!open)});nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",close));document.addEventListener("keydown",e=>{if(e.key==="Escape")close()})}
 let lock=false;window.addEventListener("scroll",()=>{if(lock)return;lock=true;requestAnimationFrame(()=>{const y=window.scrollY||0,max=document.documentElement.scrollHeight-window.innerHeight;if(header)header.classList.toggle("is-scrolled",y>15);if(bar)bar.style.transform="scaleX("+(max>0?y/max:0)+")";lock=false})},{passive:true});
