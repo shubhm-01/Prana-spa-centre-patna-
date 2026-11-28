@@ -1,9 +1,6 @@
-/about.html /#about 301
-/service.html /#treatments 301
-/price.html /#pricing 301
-/team.html /#approach 301
-/testimonial.html /#approach 301
-/gallery.html /#gallery 301
-/appointment.html /#booking 301
-/contact.html /#visit 301
+/service.html /services/ 301
+/price.html /pricing.html 301
+/appointment.html /booking.html 301
+/team.html /about.html#care 301
+/testimonial.html /about.html#care 301
 /404.html / 301
