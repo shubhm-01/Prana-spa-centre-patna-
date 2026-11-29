@@ -1,0 +1,33 @@
+# Prana Spa Centre — Patna
+
+> Official website for Prana Spa Centre in Sri Krishna Puri, Boring Road, Patna, Bihar, India.
+
+## Main pages
+- Home: https://prana-spa-centre-patna-new.pages.dev/
+- Treatment directory: https://prana-spa-centre-patna-new.pages.dev/services/
+- Pricing: https://prana-spa-centre-patna-new.pages.dev/pricing
+- Gallery: https://prana-spa-centre-patna-new.pages.dev/gallery
+- About: https://prana-spa-centre-patna-new.pages.dev/about
+- Appointment enquiry: https://prana-spa-centre-patna-new.pages.dev/booking
+- Contact and location: https://prana-spa-centre-patna-new.pages.dev/contact
+
+## Treatment categories
+- Massage therapies: https://prana-spa-centre-patna-new.pages.dev/services/massage-therapies
+- Focused therapies: https://prana-spa-centre-patna-new.pages.dev/services/focused-therapies
+- Face and body rituals: https://prana-spa-centre-patna-new.pages.dev/services/face-body-rituals
+- Hands and feet: https://prana-spa-centre-patna-new.pages.dev/services/hands-feet
+
+## Business information published on the website
+- Name: Prana Spa Centre
+- Location: J479+262, Boring Road, beside Karlo Automobiles, crossing, Sri Krishna Puri, Patna, Bihar 800001, India
+- Phone and WhatsApp: +91 82109 76669
+- Published hours: Sunday–Friday, 07:00 am–02:30 am; Saturday closed
+
+## Important accuracy notes
+- The website's 26-treatment expanded menu and displayed prices are proposed introductory offers, not a verified existing rate card. Ask the business to confirm service availability, session duration, inclusions and final rates.
+- Pexels images and video are illustrative stock media. They do not depict the actual premises or prove that a specific facility or treatment is available.
+- Appointment forms open a WhatsApp enquiry. They do not create a confirmed booking or live availability record.
+
+## Discovery
+- XML sitemap: https://prana-spa-centre-patna-new.pages.dev/sitemap.xml
+- Robots policy: https://prana-spa-centre-patna-new.pages.dev/robots.txt

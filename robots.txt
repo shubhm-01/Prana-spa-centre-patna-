@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prana-spa-centre-patna-new.pages.dev/sitemap.xml
