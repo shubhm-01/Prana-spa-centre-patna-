@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --color-alabaster: #F8F5F0;
+  --color-limestone: #EFE9DF;
+  --color-border-warm: #E5DDD0;
+  --color-espresso: #1C1917;
+  --color-charcoal: #1F1B18;
+  --color-taupe: #5C554E;
+  --color-gold: #A8834B;
+  --color-gold-hover: #8E6C39;
+  --color-sage: #5B6B5A;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F8F5F0;
+    color: #1F1B18;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Silk warm-sand ambient mesh background (GPU composited, lightweight) */
+@keyframes silkDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(2%, -2%, 0) scale(1.04);
+  }
+}
+
+.ambient-silk-mesh {
+  background:
+    radial-gradient(ellipse 65% 55% at 20% 25%, rgba(168, 131, 75, 0.24) 0%, transparent 65%),
+    radial-gradient(ellipse 55% 60% at 82% 70%, rgba(239, 233, 223, 0.14) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 45% at 50% 90%, rgba(91, 107, 90, 0.14) 0%, transparent 60%);
+  animation: silkDrift 18s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Infinite smooth horizontal review marquee (pauses on hover/touch) */
+@keyframes marqueeScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 46s linear infinite;
+  will-change: transform;
+}
+
+.marquee-wrapper:hover .marquee-track,
+.marquee-wrapper:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Safe area padding utility for mobile sticky bottom bar */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Hide horizontal scrollbar cleanly on mobile swipe carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Respect reduced motion globally */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .ambient-silk-mesh,
+  .marquee-track {
+    animation: none !important;
+  }
+}
